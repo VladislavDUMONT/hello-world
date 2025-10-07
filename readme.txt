@@ -1,1 +1,2 @@
 "Bonjour!"
+"Tranquille ou quoi?"
